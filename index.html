@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>언제 볼까? - 모임 시간 정하기 | 루미 오락실</title>
 <meta name="description" content="링크 하나로 친구들과 모두 되는 시간 찾기">
-<meta name="author" content="lumimori38">
+<meta name="author" content="lumiarcade">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="루미 오락실">
 <meta property="og:title" content="언제 볼까? - 모임 시간 정하기 | 루미 오락실">
 <meta property="og:description" content="링크 하나로 친구들과 모두 되는 시간 찾기">
-<meta property="og:url" content="https://lumimori38.github.io/meet-time/">
-<meta property="og:image" content="https://lumimori38.github.io/meet-time/og-image.png">
+<meta property="og:url" content="https://lumiarcade.app/meet-time/">
+<meta property="og:image" content="https://lumiarcade.app/meet-time/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@lumimori38">
-<meta name="twitter:creator" content="@lumimori38">
+<meta name="twitter:site" content="@lumiarcade">
+<meta name="twitter:creator" content="@lumiarcade">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#1747d1">
@@ -231,7 +231,7 @@ const FIREBASE_CONFIG = {
 };
 
 const NAME = '언제 볼까?';
-const HOME = 'https://lumimori38.github.io/';
+const HOME = 'https://lumiarcade.app/';
 const WD = ['일','월','화','수','목','금','토'];
 const app = document.getElementById('app');
 const touchy = matchMedia('(pointer:coarse)').matches;
@@ -257,7 +257,7 @@ const ico = {
   x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>',
   pen:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>'
 };
-const footer = full => '<footer class="lumi-ft">쓸데없이 진심인 B급 콘텐츠<br>' + (full ? NAME + ' × ' : '') + '<a href="' + HOME + '">©루미 오락실</a> · lumimori38</footer>';
+const footer = full => '<footer class="lumi-ft">쓸데없이 진심인 B급 콘텐츠<br>' + (full ? NAME + ' × ' : '') + '<a href="' + HOME + '">©루미 오락실</a> · lumiarcade</footer>';
 
 function localStore(){
   let uid = LS.get('em-uid', null);
